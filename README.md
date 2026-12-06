@@ -98,10 +98,10 @@
     </a>
   </p>
 
-  <h4>🧰 IDEs, Tools, OS & Platforms</h4>
+  <h4>🧰 IDEs & Tools</h4>
   <p>
     <a href="https://skillicons.dev">
-      <img src="https://skillicons.dev/icons?i=vscode,visualstudio,pycharm,eclipse,git,github,selenium,debian,kali,windows,blender,stackoverflow&perline=6" alt="Tools, IDEs, and Platforms" />
+      <img src="https://skillicons.dev/icons?i=vscode,visualstudio,pycharm,eclipse,git,github,blender,stackoverflow&perline=6" alt="Tools, IDEs, and Platforms" />
     </a>
   </p>
 
