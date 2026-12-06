@@ -101,7 +101,7 @@
   <h4>🧰 IDEs & Tools</h4>
   <p>
     <a href="https://skillicons.dev">
-      <img src="https://skillicons.dev/icons?i=vscode,visualstudio,pycharm,eclipse,git,github,blender,stackoverflow&perline=6" alt="Tools, IDEs, and Platforms" />
+      <img src="https://skillicons.dev/icons?i=vscode,visualstudio,pycharm,git,github,blender&perline=6" alt="Tools, IDEs, and Platforms" />
     </a>
   </p>
 
